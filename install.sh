@@ -7,12 +7,12 @@ case "$*" in
     -y|--check) mode=$1 ;;
     *) die "Использование: sh install.sh --check или sh install.sh -y" ;;
 esac
-app=skyline-2.0.4-r17-nanopi-r3s-generic.apk
+app=skyline-2.0.4-r18-nanopi-r3s-generic.apk
 core=tachyon-core-aarch64-v0.7.7.apk
-app_sha=78f2b47d0d57ffbca2283cc8a129f19912b04760f166963dc489f42b7b9a506c
+app_sha=3d9e3f26b913c4d29c2a46c80f845141dfdd4734dd8833ef20d20d73c3052260
 core_sha=068cb20715c95e358988fe24eaa3b8bedbe487aee2a715c86fcebb4ca9d1b4c8
-bin_sha=4bcda24c643513184aea06cb43990a7777a50b13cadf6c1dcbf82f9f9362cc55
-echo "Skyline Aurora 2.0.4-r17 • NanoPi R3S / Xiaomi AX3000T • тестовая сборка"
+bin_sha=f577b705f3181adbfaf65fed81fb69c6a505de4ecb603ff9e803c2fdc054e263
+echo "Skyline Aurora 2.0.4-r18 • NanoPi R3S / Xiaomi AX3000T • тестовая сборка"
 [ "$(id -u)" = 0 ] || die "Войдите через SSH как root."
 [ -r /etc/openwrt_release ] || die "Нужна OpenWrt."
 . /etc/openwrt_release
@@ -21,8 +21,8 @@ board=$(cat /tmp/sysinfo/board_name)
 case "$board/${DISTRIB_ARCH:-}" in
     friendlyarm,nanopi-r3s/aarch64_generic) ;;
     xiaomi,mi-router-ax3000t/aarch64_cortex-a53|xiaomi,mi-router-ax3000t-ubootmod/aarch64_cortex-a53)
-        app=skyline-2.0.4-r17-ax3000t-cortex-a53.apk
-        app_sha=71eb0d729e5eeb4383b765db76345ca23164358594721c070cf0bda2be37a4ce ;;
+        app=skyline-2.0.4-r18-ax3000t-cortex-a53.apk
+        app_sha=cfb478a5990f5f3a907c3736654e089c7ac3bdd572a7255a6b069c016baaddac ;;
     *) die "Неподдерживаемая модель или архитектура: $board / ${DISTRIB_ARCH:-?}" ;;
 esac
 echo "$board → $app"
@@ -36,8 +36,8 @@ fi
 old=$(apk list -I tachyon 2>/dev/null | sed -n 's/^tachyon-\([0-9][^ ]*\) .*/\1/p')
 if installed tachyon; then
     case "$old" in
-        2.0.4-r17) ;;
-        2.*) [ "$(apk version -t "$old" 2.0.4-r17)" = '<' ] || die "Не понижаю версию $old." ;;
+        2.0.4-r18) ;;
+        2.*) [ "$(apk version -t "$old" 2.0.4-r18)" = '<' ] || die "Не понижаю версию $old." ;;
         *) die "Неподдерживаемая версия Tachyon: $old" ;;
     esac
     echo "Будет проверена замена пакета tachyon $old. Возможен перерыв связи."
@@ -53,7 +53,7 @@ fetch() {
     wget -O "$tmp/$1" "$2/$1" || die "Ошибка загрузки $1"
     echo "$3  $tmp/$1" | sha256sum -c - || die "Ошибка SHA-256 для $1"
 }
-fetch "$app" https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r17 "$app_sha"
+fetch "$app" https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r18 "$app_sha"
 need_core=yes
 if [ -x /usr/bin/tachyon-core ]; then
     /usr/bin/tachyon-core version || die "Не работает установленное ядро."
@@ -68,8 +68,8 @@ for p in ca-bundle curl nftables ip-full kmod-nft-tproxy kmod-tun kmod-inet-diag
 done
 echo "Недостающие зависимости:${deps:- нет}"
 [ "$mode" = -y ] || { echo "Проверка загрузки завершена. Изменений нет."; exit 0; }
-if [ "$old" = 2.0.4-r17 ] && echo "$bin_sha  /usr/bin/tachyon" | sha256sum -c - && [ "$need_core" = no ] && [ -z "$deps" ] && /etc/init.d/tachyon running; then
-    echo "Skyline r17 уже запущен."
+if [ "$old" = 2.0.4-r18 ] && echo "$bin_sha  /usr/bin/tachyon" | sha256sum -c - && [ "$need_core" = no ] && [ -z "$deps" ] && /etc/init.d/tachyon running; then
+    echo "Skyline r18 уже запущен."
     exit 0
 fi
 required=48128
@@ -97,7 +97,7 @@ if [ "$need_core" = yes ]; then set -- "$tmp/$core" "$@"; fi
 [ "$(free_kb /etc)" -ge "$required" ] || die "Недостаточно места после установки зависимостей."
 umask 022
 apk add --allow-untrusted --no-network --repositories-file /dev/null --force-reinstall "$@" || die "Ошибка apk. Копия настроек в $backup."
-echo "$bin_sha  /usr/bin/tachyon" | sha256sum -c - || die "Бинарный файл отличается от r17."
+echo "$bin_sha  /usr/bin/tachyon" | sha256sum -c - || die "Бинарный файл отличается от r18."
 /usr/bin/tachyon --version
 /usr/bin/tachyon-core version
 /etc/init.d/tachyon enable
