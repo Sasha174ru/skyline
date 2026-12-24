@@ -1,17 +1,23 @@
-# Skyline Aurora 2.0.4-r14
+# Skyline Aurora 2.0.4-r15
 
 Тестовая сборка [Tachyon](https://github.com/Dushnilin/tachyon) для OpenWrt 25.12.x с APK. Устанавливает приложение и панель маршрутизации. Прошивка роутера сохраняется.
 
 | Модель | Архитектура OpenWrt | Пакет |
 | --- | --- | --- |
-| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r14/skyline-2.0.4-r14-nanopi-r3s-aarch64_generic.apk) |
-| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r14/skyline-2.0.4-r14-ax3000t-aarch64_cortex-a53.apk) |
+| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r15/skyline-2.0.4-r15-nanopi-r3s-generic.apk) |
+| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r15/skyline-2.0.4-r15-ax3000t-cortex-a53.apk) |
 
 Для заводской прошивки Xiaomi и OpenWrt с opkg этот метод не подходит.
 
-## Изменения r14
+## Изменения r15
 
-Единая кнопка «Мастер настроек» вместо четырёх верхних вкладок. Расширенные настройки доступны из главного меню.
+Единая кнопка «Мастер настроек» и расширенные настройки в главном меню. После мессенджеров мастер предлагает маршрут для нейросетей.
+
+## Обновление из интерфейса
+
+После установки r15 через Termius выберите Настройки → Обновление Skyline → Проверить обновления. При наличии новой версии нажмите «Обновить Skyline». Источник — Sasha174ru/skyline. Для встроенной установки публикуется отдельный универсальный ARM64 APK с метаданными noarch, а модельные APK используются установщиком Termius.
+
+Релизы для встроенного каталога публикуются в обычном канале GitHub, даже пока сборки тестовые. Проверка физического обновления ещё предстоит.
 
 ## Установка через Termius
 
@@ -42,8 +48,8 @@ wget -O /tmp/skyline-setup.sh https://raw.githubusercontent.com/Sasha174ru/skyli
 
 ## Состав выпуска
 
-[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r14) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r14/Skyline-Aurora-r14-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
+[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r15) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r15/Skyline-Aurora-r15-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
 
-Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r14 для обеих моделей обновлена панель. Статический бинарный файл AArch64 и все данные пакета идентичны версии R3S. Установка на физических устройствах не проверена. Встроенный 60-секундный откат относится только к пробному применению настроек в работающем процессе. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
+Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r15 для обеих моделей обновлена панель. Статический бинарный файл AArch64 и все данные пакета идентичны версии R3S. Установка на физических устройствах не проверена. Встроенный 60-секундный откат относится только к пробному применению настроек в работающем процессе. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
 
-Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r14 на базе Tachyon 2.0.4.
+Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r15 на базе Tachyon 2.0.4.
