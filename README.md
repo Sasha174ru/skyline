@@ -1,15 +1,17 @@
-# Skyline Aurora 2.0.4-r21
+# Skyline Aurora 2.0.4-r22
 
 Тестовая сборка [Tachyon](https://github.com/Dushnilin/tachyon) для OpenWrt 25.12.x с APK. Устанавливает приложение и панель маршрутизации. Прошивка роутера сохраняется.
 
 | Модель | Архитектура OpenWrt | Пакет |
 | --- | --- | --- |
-| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r21/skyline-2.0.4-r21-nanopi-r3s-generic.apk) |
-| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r21/skyline-2.0.4-r21-ax3000t-cortex-a53.apk) |
+| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r22/skyline-2.0.4-r22-nanopi-r3s-generic.apk) |
+| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r22/skyline-2.0.4-r22-ax3000t-cortex-a53.apk) |
 
 Для заводской прошивки Xiaomi и OpenWrt с opkg этот метод не подходит.
 
-## Изменения r21
+## Изменения r22
+
+Добавлены предупреждения о пересечениях RuTracker и общих списков, поиск по доменам в полном каталоге и подтверждение массовой замены ранее выбранных маршрутов. При отмене сохраняется прежний выбор, включая YouTube Adaptive → VPN.
 
 Подробный выбор маршрута по категориям. 14 категорий и 157 строк выбора, в том числе 37 игровых пунктов. MAX и WhatsApp находятся в разных категориях. Отдельно доступны Xbox, Roblox, Lift, Zona, Lampa, HDRezka, GitHub, Supabase и Cloudflare. Доменные записи используют условия user_domains; готовые списки используют community_lists. Общие списки и индивидуальные записи с разными маршрутами проверяются на конфликт.
 
@@ -21,7 +23,7 @@
 
 ## Обновление из интерфейса
 
-После установки r21 через Termius выберите Настройки → Обновление Skyline → Проверить обновления. При наличии новой версии нажмите «Обновить Skyline». Источник — Sasha174ru/skyline. Для встроенной установки публикуется отдельный универсальный ARM64 APK с метаданными noarch, а модельные APK используются установщиком Termius.
+После установки r22 через Termius выберите Настройки → Обновление Skyline → Проверить обновления. При наличии новой версии нажмите «Обновить Skyline». Источник — Sasha174ru/skyline. Для встроенной установки публикуется отдельный универсальный ARM64 APK с метаданными noarch, а модельные APK используются установщиком Termius.
 
 Релизы для встроенного каталога публикуются в обычном канале GitHub, даже пока сборки тестовые. Проверка физического обновления ещё предстоит.
 
@@ -54,8 +56,8 @@ wget -O /tmp/skyline-setup.sh https://raw.githubusercontent.com/Sasha174ru/skyli
 
 ## Состав выпуска
 
-[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r21) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r21/Skyline-Aurora-r21-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
+[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r22) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r22/Skyline-Aurora-r22-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
 
-Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r21 для обеих моделей обновлена панель. Статический бинарный файл AArch64 и все данные пакета идентичны версии R3S. Установка на физических устройствах не проверена. Встроенный 60-секундный откат относится только к пробному применению настроек в работающем процессе. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
+Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r22 для обеих моделей обновлена панель. Статический бинарный файл AArch64 и все данные пакета идентичны версии R3S. Установка на физических устройствах не проверена. Встроенный 60-секундный откат относится только к пробному применению настроек в работающем процессе. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
 
-Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r21 на базе Tachyon 2.0.4.
+Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r22 на базе Tachyon 2.0.4.
