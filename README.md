@@ -1,13 +1,17 @@
-# Skyline Aurora 2.0.4-r37
+# Skyline Aurora 2.0.4-r38
 
 Тестовая сборка [Tachyon](https://github.com/Dushnilin/tachyon) для OpenWrt 25.12.x с APK. Устанавливает приложение и панель маршрутизации. Прошивка роутера сохраняется.
 
 | Модель | Архитектура OpenWrt | Пакет |
 | --- | --- | --- |
-| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r37/skyline-2.0.4-r37-nanopi-r3s-generic.apk) |
-| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r37/skyline-2.0.4-r37-ax3000t-cortex-a53.apk) |
+| FriendlyElec NanoPi R3S | aarch64_generic | [NanoPi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r38/skyline-2.0.4-r38-nanopi-r3s-generic.apk) |
+| Xiaomi AX3000T, стандартная разметка или U-Boot mod | aarch64_cortex-a53 | [Xiaomi APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r38/skyline-2.0.4-r38-ax3000t-cortex-a53.apk) |
 
 Для заводской прошивки Xiaomi и OpenWrt с opkg этот метод не подходит.
+
+## Изменения r38
+
+Диагностика проверяет до двух дополнительных узлов выбранного VPN-пула при сбое активного узла. Если хотя бы один отвечает или проверена только часть пула, мастер сохраняет предпочтение VPN. Массовое тестирование выполняется по два сервиса одновременно; итог содержит отдельные ответы по выбранному и запасному маршруту и причины неполучения стабильных HTTPS-ответов. Улучшено мобильное отображение и сводка завершения.
 
 ## Изменения r37
 
@@ -114,8 +118,8 @@ wget -O /tmp/skyline-setup.sh https://raw.githubusercontent.com/Sasha174ru/skyli
 
 ## Состав выпуска
 
-[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r37) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r37/Skyline-Aurora-r37-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
+[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r38) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r38/Skyline-Aurora-r38-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
 
 Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r24 для обеих моделей собраны новый статический бинарный файл AArch64 и панель. Проверены ARM64-компиляция, 1977 тестов панели и оба сценария отката на виртуальном OpenWrt 25.12.7 (Cortex-A53): по истечении 60 секунд и после внезапного отключения питания. В обоих случаях конфигурация восстановилась побайтно. Проверка таймера выполнялась с остановленным ядром; установка на физических устройствах ещё не проверена. Контрольная копия пробного применения сохраняется до подтверждения или восстановления. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
 
-Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r37 на базе Tachyon 2.0.4.
+Лицензия приложения и установщика — GPL-2.0-only. Исходная сборка предоставлена как Skyline Aurora r38 на базе Tachyon 2.0.4.
