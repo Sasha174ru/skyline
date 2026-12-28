@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "domains": {
+    "skyline_wot_modern_armor": [
+      "modernarmor.worldoftanks.com",
+      "console.worldoftanks.com",
+      "api-console.worldoftanks.com",
+      "cmbe-console.worldoftanks.com",
+      "reg-cbprodretail.wgcdn.co",
+      "csis-cbprodretail.wargaming.net",
+      "xms-console.wargaming.net",
+      "samsaexternal-cbprodretail.wargaming.net",
+      "authm-cbprodretail.wargaming.net",
+      "spartan-cbprodretail.wargaming.net"
+    ],
+    "skyline_signal": [
+      "signal.org",
+      "whispersystems.org"
+    ],
+    "skyline_viber": [
+      "viber.com"
+    ],
+    "skyline_teamspeak": [
+      "teamspeak.com",
+      "myteamspeak.com"
+    ],
+    "skyline_matrix": [
+      "matrix.org",
+      "element.io"
+    ],
+    "skyline_max": [
+      "max.ru"
+    ],
+    "skyline_vk_messenger": [
+      "vk.me",
+      "vk.com",
+      "vk.ru"
+    ],
+    "skyline_ok": [
+      "ok.ru",
+      "odnoklassniki.ru"
+    ],
+    "skyline_dzen": [
+      "dzen.ru"
+    ],
+    "skyline_pikabu": [
+      "pikabu.ru"
+    ],
+    "skyline_tenchat": [
+      "tenchat.ru"
+    ],
+    "skyline_instagram": [
+      "instagram.com",
+      "cdninstagram.com"
+    ],
+    "skyline_facebook": [
+      "facebook.com",
+      "fbcdn.net",
+      "fb.com",
+      "fb.me"
+    ],
+    "skyline_threads": [
+      "threads.net",
+      "threads.com"
+    ],
+    "skyline_tamtam": [
+      "tamtam.chat"
+    ],
+    "skyline_telemost": [
+      "telemost.yandex.ru"
+    ],
+    "skyline_disney": [
+      "disneyplus.com",
+      "bamgrid.com"
+    ],
+    "skyline_hbomax": [
+      "max.com",
+      "hbomax.com"
+    ],
+    "skyline_primevideo": [
+      "primevideo.com",
+      "aiv-cdn.net"
+    ],
+    "skyline_hulu": [
+      "hulu.com"
+    ],
+    "skyline_plex": [
+      "plex.tv",
+      "plex.direct"
+    ],
+    "skyline_rutube": [
+      "rutube.ru"
+    ],
+    "skyline_vkvideo": [
+      "vkvideo.ru"
+    ],
+    "skyline_kinopoisk": [
+      "kinopoisk.ru"
+    ],
+    "skyline_ivi": [
+      "ivi.ru",
+      "ivi.tv"
+    ],
+    "skyline_okko": [
+      "okko.tv",
+      "okko.sport"
+    ],
+    "skyline_wink": [
+      "wink.ru"
+    ],
+    "skyline_kion": [
+      "kion.ru"
+    ],
+    "skyline_start": [
+      "start.ru"
+    ],
+    "skyline_premier": [
+      "premier.one"
+    ],
+    "skyline_smotrim": [
+      "smotrim.ru"
+    ],
+    "skyline_zona": [
+      "zona.pub"
+    ],
+    "skyline_lampa": [
+      "lampa.mx",
+      "cub.best",
+      "cub.black"
+    ],
+    "skyline_lift": [
+      "liftapp.ink",
+      "liftw.ws",
+      "lift3.ws"
+    ],
+    "skyline_pornhub": [
+      "pornhub.com"
+    ],
+    "skyline_xvideos": [
+      "xvideos.com"
+    ],
+    "skyline_xhamster": [
+      "xhamster.com"
+    ],
+    "skyline_rutracker": [
+      "rutracker.org"
+    ],
+    "skyline_rutor": [
+      "rutor.info"
+    ],
+    "skyline_nnmclub": [
+      "nnmclub.to"
+    ],
+    "skyline_kinozal": [
+      "kinozal.tv"
+    ],
+    "skyline_nyaa": [
+      "nyaa.si"
+    ],
+    "skyline_gosuslugi": [
+      "gosuslugi.ru"
+    ],
+    "skyline_nalog": [
+      "nalog.gov.ru",
+      "nalog.ru"
+    ],
+    "skyline_sfr": [
+      "sfr.gov.ru"
+    ],
+    "skyline_mfc": [
+      "xn--d1achjhdicc8bh4h.xn--p1ai"
+    ],
+    "skyline_social_support": [
+      "mintrud.gov.ru",
+      "egisso.ru"
+    ],
+    "skyline_fssp": [
+      "fssp.gov.ru"
+    ],
+    "skyline_gis_zhkh": [
+      "dom.gosuslugi.ru"
+    ],
+    "skyline_work_russia": [
+      "trudvsem.ru"
+    ],
+    "skyline_emias": [
+      "emias.info"
+    ],
+    "skyline_rosreestr": [
+      "rosreestr.ru"
+    ],
+    "skyline_mos": [
+      "mos.ru"
+    ],
+    "skyline_sber": [
+      "sberbank.ru"
+    ],
+    "skyline_tbank": [
+      "tbank.ru",
+      "tinkoff.ru"
+    ],
+    "skyline_vtb": [
+      "vtb.ru"
+    ],
+    "skyline_alfa": [
+      "alfabank.ru"
+    ],
+    "skyline_gpb": [
+      "gazprombank.ru"
+    ],
+    "skyline_rshb": [
+      "rshb.ru"
+    ],
+    "skyline_psb": [
+      "psbank.ru"
+    ],
+    "skyline_sovcombank": [
+      "sovcombank.ru"
+    ],
+    "skyline_mts": [
+      "mts.ru"
+    ],
+    "skyline_megafon": [
+      "megafon.ru"
+    ],
+    "skyline_beeline": [
+      "beeline.ru"
+    ],
+    "skyline_t2": [
+      "t2.ru",
+      "tele2.ru"
+    ],
+    "skyline_yota": [
+      "yota.ru"
+    ],
+    "skyline_sbermobile": [
+      "sbermobile.ru"
+    ],
+    "skyline_gpbmobile": [
+      "gpbmobile.ru"
+    ],
+    "skyline_rostelecom": [
+      "rt.ru"
+    ],
+    "skyline_ozon": [
+      "ozon.ru"
+    ],
+    "skyline_wildberries": [
+      "wildberries.ru",
+      "wb.ru"
+    ],
+    "skyline_avito": [
+      "avito.ru"
+    ],
+    "skyline_yandex_market": [
+      "market.yandex.ru"
+    ],
+    "skyline_megamarket": [
+      "megamarket.ru"
+    ],
+    "skyline_amazon_shop": [
+      "amazon.com",
+      "amazon.co.uk",
+      "amazon.de",
+      "amazon.fr",
+      "amazon.it",
+      "amazon.es",
+      "amazon.ca",
+      "amazon.co.jp"
+    ],
+    "skyline_ebay": [
+      "ebay.com",
+      "ebay.co.uk",
+      "ebay.de"
+    ],
+    "skyline_aliexpress": [
+      "aliexpress.com",
+      "aliexpress.ru"
+    ],
+    "skyline_temu": [
+      "temu.com"
+    ],
+    "skyline_etsy": [
+      "etsy.com"
+    ],
+    "skyline_iherb": [
+      "iherb.com"
+    ],
+    "skyline_poizon": [
+      "poizon.com",
+      "dewu.com"
+    ],
+    "skyline_stockx": [
+      "stockx.com"
+    ],
+    "skyline_dns_shop": [
+      "dns-shop.ru"
+    ],
+    "skyline_mvideo": [
+      "mvideo.ru",
+      "eldorado.ru"
+    ],
+    "skyline_citilink": [
+      "citilink.ru"
+    ],
+    "skyline_restore": [
+      "re-store.ru"
+    ],
+    "skyline_technopark": [
+      "technopark.ru"
+    ],
+    "skyline_onlinetrade": [
+      "onlinetrade.ru"
+    ],
+    "skyline_holodilnik": [
+      "holodilnik.ru"
+    ],
+    "skyline_lemanapro": [
+      "lemanapro.ru"
+    ],
+    "skyline_petrovich": [
+      "petrovich.ru"
+    ],
+    "skyline_sportmaster": [
+      "sportmaster.ru"
+    ],
+    "skyline_magnit": [
+      "magnit.ru"
+    ],
+    "skyline_5ka": [
+      "5ka.ru"
+    ],
+    "skyline_perekrestok": [
+      "perekrestok.ru"
+    ],
+    "skyline_lenta": [
+      "lenta.com"
+    ],
+    "skyline_auchan": [
+      "auchan.ru"
+    ],
+    "skyline_supabase": [
+      "supabase.co",
+      "supabase.com"
+    ],
+    "skyline_vercel": [
+      "vercel.com",
+      "vercel.app"
+    ],
+    "skyline_netlify": [
+      "netlify.com",
+      "netlify.app"
+    ],
+    "skyline_cloudflare": [
+      "cloudflare.com"
+    ]
+  }
+}
