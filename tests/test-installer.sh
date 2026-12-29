@@ -4,7 +4,7 @@ set -eu
 installer=${1:-install.sh}
 selector=$(sed -n '/^select_platform() {$/,/^}$/p' "$installer")
 [ -n "$selector" ]
-version=2.0.4-r54
+version=2.0.4-r55
 die() { exit 1; }
 eval "$selector"
 check() (
