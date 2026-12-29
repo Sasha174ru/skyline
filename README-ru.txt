@@ -1,5 +1,5 @@
-Skyline Aurora 2.0.4-r52 — приложение маршрутизации для OpenWrt 25.12.x с APK.
-Поддерживаются FriendlyElec NanoPi R3S и Xiaomi AX3000T с соответствующей архитектурой ARM64. Это приложение, которое устанавливается на уже работающий OpenWrt.
+Skyline Aurora 2.0.4-r53 — приложение маршрутизации для OpenWrt 25.12.x (APK) и 24.10.x (OPKG).
+Поддерживаются архитектуры ARM64, ARMv7 с VFPv3/VFPv4 и x86-64 при наличии достаточных ресурсов и совместимой OpenWrt. Установщик автоматически выбирает пакет по архитектуре.
 
 Установка через SSH (Termius):
 wget -O /tmp/skyline-setup.sh https://raw.githubusercontent.com/Sasha174ru/skyline/main/install.sh && sh /tmp/skyline-setup.sh -y
