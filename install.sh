@@ -7,7 +7,7 @@ case "$*" in
     -y|--check) mode=$1 ;;
     *) die "Использование: sh install.sh --check или sh install.sh -y" ;;
 esac
-version=2.0.4-r64
+version=2.0.4-r65
 release_url="https://github.com/Sasha174ru/skyline/releases/download/v$version"
 core_url=https://github.com/Dushnilin/tachyon-core/releases/download/v0.7.7
 [ "$(id -u)" = 0 ] || die "Войдите через SSH как root."
@@ -43,12 +43,12 @@ core=tachyon-core-$family-v0.7.7.$ext
 # Release manifest: replaced by the packaging script with verified digests.
 case "$family/$ext" in
     # BEGIN RELEASE DIGESTS
-    aarch64/apk) app_sha=af3c5d0bdbacec8422342168db249ceb4dfb631c85a782ae9e936ee2b1576ab2; core_sha=068cb20715c95e358988fe24eaa3b8bedbe487aee2a715c86fcebb4ca9d1b4c8; bin_sha=6136d4ddd17e9f77690fff4ccb679cd078d452db6890bafc666ac14bfd253c62 ;;
-    aarch64/ipk) app_sha=900611b8301c28293ca3ee505ab47dc1308a775b54da604f180b12f09e3df417; core_sha=6be652ef95faaa83f847e92b60be11b4cc2e076cc003202fa1a5e76f9618b1e6; bin_sha=6136d4ddd17e9f77690fff4ccb679cd078d452db6890bafc666ac14bfd253c62 ;;
-    armv7/apk) app_sha=411187eb3cafe262217932608be0d8cf04775f1289edf208c59350cbf44211b3; core_sha=284f9e74510dac1c8a0e37a32ba7f1e39695e05842ccda620c7d2529e0b4b6c9; bin_sha=b217df4e82b048f681c3fc5539625dff7cc255df7be1f245d02fa39d09d8674d ;;
-    armv7/ipk) app_sha=d460940876d99035d36a26bf1c024d6ef66d78ab2949886ce063279463af57ff; core_sha=f73a191fa36b436e718b1b5d858d9e91b363fd62520aa9c71dc1ee057378c005; bin_sha=b217df4e82b048f681c3fc5539625dff7cc255df7be1f245d02fa39d09d8674d ;;
-    x86_64/apk) app_sha=f88bb7292217313f7dabd491fb2ee2276ae65ea33e2b930c984a31f3be47affc; core_sha=543b3d82cad4abdc3f87635887608f834b1e1c78bf7aab7f59eccf788c5c5e30; bin_sha=43f6ca09a54cbd18a9573633182f6381be0c37a756129a2d18cd53ea0678e844 ;;
-    x86_64/ipk) app_sha=0de0f78821bab2f98901654a60caf56909e79e2086096cf27d35e57f7fb12b1a; core_sha=112f8a6da9a39d9b700a1a5be5a84a43557ae260182c978e52222dd42f143b75; bin_sha=43f6ca09a54cbd18a9573633182f6381be0c37a756129a2d18cd53ea0678e844 ;;
+    aarch64/apk) app_sha=6b4fd143b7448c7e1aa56eaeb160d0e78f0d5a5671697dee9cb6d2285cf50f00; core_sha=068cb20715c95e358988fe24eaa3b8bedbe487aee2a715c86fcebb4ca9d1b4c8; bin_sha=4a2ae0bc7c7f7672d7a3495cf19b97e54b8a54126770a9706dc4e047fe85eb8e ;;
+    aarch64/ipk) app_sha=5a245227040422f98671fa046220bb47d0f19af14a396f2d20c9670459ce017e; core_sha=6be652ef95faaa83f847e92b60be11b4cc2e076cc003202fa1a5e76f9618b1e6; bin_sha=4a2ae0bc7c7f7672d7a3495cf19b97e54b8a54126770a9706dc4e047fe85eb8e ;;
+    armv7/apk) app_sha=01cfd87b5650fac310d982b945149f866f766828288da24502230781c89c45a2; core_sha=284f9e74510dac1c8a0e37a32ba7f1e39695e05842ccda620c7d2529e0b4b6c9; bin_sha=95fd71ca03b9af0fbbb7087782bc905b5909ffca204634bc5438bb1004e26c35 ;;
+    armv7/ipk) app_sha=b213f31437f8c5cf50e2aa03e3da18b6427aadb12855336a08edb15d1c4ddff4; core_sha=f73a191fa36b436e718b1b5d858d9e91b363fd62520aa9c71dc1ee057378c005; bin_sha=95fd71ca03b9af0fbbb7087782bc905b5909ffca204634bc5438bb1004e26c35 ;;
+    x86_64/apk) app_sha=26e66280426bd1b84c3ed7e43e043521770f0fb9d108c01e913becb09157c376; core_sha=543b3d82cad4abdc3f87635887608f834b1e1c78bf7aab7f59eccf788c5c5e30; bin_sha=7bf27da0822fd370381afa8aac3f23648cbbbbbdc7c293d1c0f5c2a9ba3122f0 ;;
+    x86_64/ipk) app_sha=77b6e0384f5147594a8a14c8a710fbef3e7601fb9fd959c5749cb7897fe525ce; core_sha=112f8a6da9a39d9b700a1a5be5a84a43557ae260182c978e52222dd42f143b75; bin_sha=7bf27da0822fd370381afa8aac3f23648cbbbbbdc7c293d1c0f5c2a9ba3122f0 ;;
     # END RELEASE DIGESTS
     *) die "Нет контрольных сумм для выбранного пакета." ;;
 esac
