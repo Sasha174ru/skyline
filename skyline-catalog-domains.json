@@ -356,6 +356,14 @@
     ],
     "skyline_cloudflare": [
       "cloudflare.com"
+    ],
+    "skyline_aws_portal": [
+      "aws.amazon.com",
+      "console.aws.amazon.com"
+    ],
+    "skyline_meta_portal": [
+      "www.meta.com",
+      "auth.meta.com"
     ]
   }
 }
