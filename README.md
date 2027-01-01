@@ -1,14 +1,18 @@
-# Skyline Aurora 2.0.4-r66
+# Skyline Aurora 2.0.4-r67
 
 Сборка [Tachyon](https://github.com/Dushnilin/tachyon) для OpenWrt. Универсальный установщик определяет модель, архитектуру, версию ОС, пакетный менеджер и запас ресурсов.
 
 | Архитектура | Примеры устройств | OpenWrt 25.12.x | OpenWrt 24.10.x |
 | --- | --- | --- | --- |
-| ARM64 (AArch64) | NanoPi R3S, Xiaomi AX3000T, NanoPi R4S/R5S/R6S, Raspberry Pi 4/5, другие ARM64-роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-aarch64-v2.0.4-r66.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-aarch64-v2.0.4-r66.ipk) |
-| ARMv7 с VFPv3/VFPv4 | Совместимые 32-битные ARMv7-роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-armv7-v2.0.4-r66.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-armv7-v2.0.4-r66.ipk) |
-| x86-64 | Мини-ПК и виртуальные роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-x86_64-v2.0.4-r66.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/skyline-x86_64-v2.0.4-r66.ipk) |
+| ARM64 (AArch64) | NanoPi R3S, Xiaomi AX3000T, NanoPi R4S/R5S/R6S, Raspberry Pi 4/5, другие ARM64-роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-aarch64-v2.0.4-r67.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-aarch64-v2.0.4-r67.ipk) |
+| ARMv7 с VFPv3/VFPv4 | Совместимые 32-битные ARMv7-роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-armv7-v2.0.4-r67.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-armv7-v2.0.4-r67.ipk) |
+| x86-64 | Мини-ПК и виртуальные роутеры | [APK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-x86_64-v2.0.4-r67.apk) | [IPK](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/skyline-x86_64-v2.0.4-r67.ipk) |
 
 Примеры моделей приведены по архитектуре. Устройство должно иметь совместимую OpenWrt, достаточный объём свободной памяти и доступные зависимости. Для MIPS, MIPSel, ARMv6, 32-битного x86 и заводских прошивок сборок пока нет.
+
+## Изменения r67
+
+Doctor до и после настройки, безопасная очистка DNS-кэша ядра и освобождение памяти по результатам диагностики, состояние Watchdog и наблюдение активных видеопотоков.
 
 ## Изменения r66
 
@@ -231,7 +235,7 @@ wget -O /tmp/skyline-setup.sh https://raw.githubusercontent.com/Sasha174ru/skyli
 
 ## Состав выпуска
 
-[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r66) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r66/Skyline-Aurora-r63-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
+[Скачать выпуск, SHA256SUMS и исходники](https://github.com/Sasha174ru/skyline/releases/tag/v2.0.4-r67) · [Исходный код приложения](https://github.com/Sasha174ru/skyline/releases/download/v2.0.4-r67/Skyline-Aurora-r67-Source.zip) · [Описание исходной сборки R3S](README-ru.txt)
 
 Для исходной версии r13 скрипт repack.py адаптирует метаданные пакета Xiaomi. В r24 для обеих моделей собраны новый статический бинарный файл AArch64 и панель. Проверены ARM64-компиляция, 1977 тестов панели и оба сценария отката на виртуальном OpenWrt 25.12.7 (Cortex-A53): по истечении 60 секунд и после внезапного отключения питания. В обоих случаях конфигурация восстановилась побайтно. Проверка таймера выполнялась с остановленным ядром; установка на физических устройствах ещё не проверена. Контрольная копия пробного применения сохраняется до подтверждения или восстановления. Скрипт из архива исходников относится к оригинальному Tachyon. Для Skyline используйте команду выше.
 
